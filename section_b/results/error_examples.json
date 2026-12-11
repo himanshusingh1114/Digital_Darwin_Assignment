@@ -1,0 +1,52 @@
+[
+ {
+  "id": "test-0001",
+  "text": "The order OD302918038155 for a Havells ceiling fan in Guwahati has not been delivered yet. I am concerned about the delay and would appreciate an update on when it will arrive. Please let me know the current status.",
+  "gold_vs_pred": {
+   "sentiment": [
+    "negative",
+    "neutral"
+   ]
+  }
+ },
+ {
+  "id": "test-0002",
+  "text": "I am from Pune and experienced a payment issue with order AB-473450. My bank statement shows a successful debit of Rs. 2,249 for the item, but the app displays the order as failed or not confirmed. I have checked multiple times, and no confirmation email has been sent. Please investigate immediately to resolve this discrepancy.",
+  "gold_vs_pred": {
+   "sentiment": [
+    "neutral",
+    "negative"
+   ]
+  }
+ },
+ {
+  "id": "test-0003",
+  "text": "Namaste, mujhe order 634129300 ke liye payment issue aa raha hai. Amount INR 3,933 deduct ho gaya lekin mera order confirm hi nahi hua. Item bhi ab tak nahi aaya. Kripya is problem ko jaldi se resolve karein, refund ya correct payment status batayein. Shukriya.",
+  "gold_vs_pred": {
+   "sentiment": [
+    "neutral",
+    "negative"
+   ]
+  }
+ },
+ {
+  "id": "test-0009",
+  "text": "Kya aap meri order AB-408012 cancel kar sakte hain? Main HP 15s laptop kharida tha lekin ab mujhe cancel karna hai. Kya process hai aur kitna time lagta hai? Mera payment already pending hai, so please guide me. Thanks!",
+  "gold_vs_pred": {
+   "sentiment": [
+    "positive",
+    "neutral"
+   ]
+  }
+ },
+ {
+  "id": "test-0010",
+  "text": "I think there’s a typo in my order 218719941 from Guwahati. The item arrived broken, and I am not sure if I need to return it or can just get a refund. Could you clarify the next steps, please?",
+  "gold_vs_pred": {
+   "intent": [
+    "damaged_item",
+    "other"
+   ]
+  }
+ }
+]

@@ -1,0 +1,10 @@
+.env
+**/.env
+section_a/out/
+__pycache__/
+*.pyc
+.venv/
+venv/
+section_b/data/_raw.jsonl
+Himanshu_code.zip
+section_c/~$*

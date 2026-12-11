@@ -1,0 +1,220 @@
+{"id": "test-0001", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "OD302918038155", "product_name": "Havells ceiling fan", "city": "Guwahati", "amount_inr": null}}
+{"id": "test-0002", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "AB-473450", "product_name": null, "city": "Pune", "amount_inr": 2249}}
+{"id": "test-0003", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "634129300", "product_name": null, "city": null, "amount_inr": 3933}}
+{"id": "test-0004", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "55529937", "product_name": "Redmi Note 12", "city": null, "amount_inr": 8210.5}}
+{"id": "test-0005", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD-2026-74553", "product_name": null, "city": "Chandigarh", "amount_inr": null}}
+{"id": "test-0006", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "ORD9852449", "product_name": "Aashirvaad atta 10kg", "city": "Chandigarh", "amount_inr": null}}
+{"id": "test-0007", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "ORD8770373", "product_name": "Casio calculator", "city": null, "amount_inr": 2727}}
+{"id": "test-0008", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "OD823796071567", "product_name": "school bag", "city": null, "amount_inr": null}}
+{"id": "test-0009", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "AB-408012", "product_name": "HP 15s laptop", "city": null, "amount_inr": null}}
+{"id": "test-0010", "output": {"intent": "other", "sentiment": "negative", "order_id": "218719941", "product_name": null, "city": "Guwahati", "amount_inr": null}}
+{"id": "test-0011", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": 49327}}
+{"id": "test-0012", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-2026-37738", "product_name": "Fastrack sunglasses", "city": null, "amount_inr": null}}
+{"id": "test-0013", "output": {"intent": "cancel_order", "sentiment": "neutral", "order_id": "AB-351021", "product_name": "Nike Revolution running shoes", "city": null, "amount_inr": null}}
+{"id": "test-0014", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "24957363", "product_name": "OnePlus Nord CE 3", "city": null, "amount_inr": 2022}}
+{"id": "test-0015", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD897217", "product_name": "Lakme foundation", "city": null, "amount_inr": 9661.99}}
+{"id": "test-0016", "output": {"intent": "cancel_order", "sentiment": "neutral", "order_id": "OD354848612377", "product_name": "Parle-G family pack", "city": null, "amount_inr": null}}
+{"id": "test-0017", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD5736225", "product_name": "null", "city": "null", "amount_inr": null}}
+{"id": "test-0018", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": "study table", "city": "Noida", "amount_inr": 9592.99}}
+{"id": "test-0019", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": "boAt Rockerz 255 earphones", "city": null, "amount_inr": null}}
+{"id": "test-0020", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "35890844", "product_name": "Fastrack sunglasses", "city": null, "amount_inr": null}}
+{"id": "test-0021", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "922535139", "product_name": null, "city": "Chandigarh", "amount_inr": 15672}}
+{"id": "test-0022", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "null", "product_name": "Dell wireless mouse", "city": "null", "amount_inr": null}}
+{"id": "test-0023", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "56795501", "product_name": "Godrej almirah", "city": null, "amount_inr": null}}
+{"id": "test-0024", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "300423664", "product_name": "Whirlpool 7kg washing machine", "city": "Delhi", "amount_inr": null}}
+{"id": "test-0025", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "AB-319588", "product_name": "School bag", "city": null, "amount_inr": 171}}
+{"id": "test-0026", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "OD754896805333", "product_name": "Kitchen knife set", "city": "Mysuru", "amount_inr": 6512.25}}
+{"id": "test-0027", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0028", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "OD965714681681", "product_name": null, "city": null, "amount_inr": 4536}}
+{"id": "test-0029", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Kochi", "amount_inr": 2717.5}}
+{"id": "test-0030", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "AB-378145", "product_name": "AB-378145", "city": null, "amount_inr": null}}
+{"id": "test-0031", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "null", "product_name": "basmati rice 5kg", "city": "Patna", "amount_inr": 9459.25}}
+{"id": "test-0032", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "ORD-2026-59544", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0033", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": "Pigeon induction cooktop", "city": null, "amount_inr": null}}
+{"id": "test-0034", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Ludhiana", "amount_inr": 649}}
+{"id": "test-0035", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "97902940", "product_name": "mehendi cones", "city": null, "amount_inr": 34188}}
+{"id": "test-0036", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "null", "product_name": "Noise smartwatch", "city": "null", "amount_inr": 643}}
+{"id": "test-0037", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "OD656568761673", "product_name": "ginger tea", "city": null, "amount_inr": 2109}}
+{"id": "test-0038", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": 761}}
+{"id": "test-0039", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "702981756", "product_name": null, "city": "Varanasi", "amount_inr": 520}}
+{"id": "test-0040", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "AB-782751", "product_name": "Prestige pressure cooker 5L", "city": "Vadodara", "amount_inr": 1465}}
+{"id": "test-0041", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Ahmedabad", "amount_inr": 1019}}
+{"id": "test-0042", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-2026-72597", "product_name": "boAt Rockerz 255 earphones", "city": null, "amount_inr": null}}
+{"id": "test-0043", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": 2739}}
+{"id": "test-0044", "output": {"intent": "cancel_order", "sentiment": "positive", "order_id": "OD930537862866", "product_name": "study table", "city": null, "amount_inr": 522}}
+{"id": "test-0045", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "69021040", "product_name": "school bag", "city": null, "amount_inr": null}}
+{"id": "test-0046", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "OD249645862209", "product_name": "Bisleri water 20L jar", "city": null, "amount_inr": 4683.25}}
+{"id": "test-0047", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Bhubaneswar", "amount_inr": 26637}}
+{"id": "test-0048", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "AB-116276", "product_name": "Borosil water bottle", "city": null, "amount_inr": 5144.25}}
+{"id": "test-0049", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0050", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-2026-67387", "product_name": "Mamaearth face wash", "city": null, "amount_inr": null}}
+{"id": "test-0051", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "997703660", "product_name": "Philips air fryer", "city": "Kanpur", "amount_inr": null}}
+{"id": "test-0052", "output": {"intent": "other", "sentiment": "neutral", "order_id": "ORD9369386", "product_name": null, "city": null, "amount_inr": 30229}}
+{"id": "test-0053", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "OD797868580450", "product_name": "Havells ceiling fan", "city": null, "amount_inr": null}}
+{"id": "test-0054", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "52435478", "product_name": "iPhone 14 case", "city": null, "amount_inr": 6947.5}}
+{"id": "test-0055", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "706542720", "product_name": null, "city": "Thane", "amount_inr": 326}}
+{"id": "test-0056", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "AB-901072", "product_name": "Sony WH-1000XM4 headphones", "city": "Visakhapatnam", "amount_inr": null}}
+{"id": "test-0057", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Mumbai", "amount_inr": 4458}}
+{"id": "test-0058", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "64803958", "product_name": "Sony WH-1000XM4 headphones", "city": null, "amount_inr": null}}
+{"id": "test-0059", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "OD608135173176", "product_name": "galat school bag", "city": "Vadodara", "amount_inr": null}}
+{"id": "test-0060", "output": {"intent": "cancel_order", "sentiment": "neutral", "order_id": "320360242", "product_name": "paneer", "city": "Gurgaon", "amount_inr": 33381}}
+{"id": "test-0061", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": null, "product_name": "Mi 10000mAh power bank", "city": null, "amount_inr": null}}
+{"id": "test-0062", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "ORD-2026-79777", "product_name": "Lakme foundation", "city": null, "amount_inr": null}}
+{"id": "test-0063", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "AB-338634", "product_name": "paneer 500g", "city": null, "amount_inr": null}}
+{"id": "test-0064", "output": {"intent": "cancel_order", "sentiment": "positive", "order_id": "ORD4492647", "product_name": null, "city": "Agra", "amount_inr": null}}
+{"id": "test-0065", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD7238095", "product_name": "Dell wireless mouse", "city": null, "amount_inr": null}}
+{"id": "test-0066", "output": {"intent": "cancel_order", "sentiment": "positive", "order_id": "555149880", "product_name": "cricket bat", "city": null, "amount_inr": null}}
+{"id": "test-0067", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "AB-418457", "product_name": "OnePlus Nord CE 3", "city": null, "amount_inr": null}}
+{"id": "test-0068", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "AB-145126", "product_name": "Bisleri water 20L jar", "city": null, "amount_inr": null}}
+{"id": "test-0069", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-2026-8226", "product_name": "Cetaphil moisturiser", "city": null, "amount_inr": null}}
+{"id": "test-0070", "output": {"intent": "other", "sentiment": "negative", "order_id": null, "product_name": "Noise smartwatch", "city": null, "amount_inr": 15773}}
+{"id": "test-0071", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "ORD7617288", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0072", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "null", "product_name": "HP 15s laptop", "city": "null", "amount_inr": null}}
+{"id": "test-0073", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "501168772", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0074", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "ORD-2026-91622", "product_name": null, "city": null, "amount_inr": 724}}
+{"id": "test-0075", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Visakhapatnam", "amount_inr": 39758}}
+{"id": "test-0076", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "45024157", "product_name": "Philips air fryer", "city": "Ranchi", "amount_inr": 5779.5}}
+{"id": "test-0077", "output": {"intent": "other", "sentiment": "negative", "order_id": "AB-978637", "product_name": "Lenovo keyboard", "city": "Thane", "amount_inr": 5614.99}}
+{"id": "test-0078", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "76162278", "product_name": "cricket bat", "city": null, "amount_inr": 493}}
+{"id": "test-0079", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-2026-72431", "product_name": null, "city": "Kochi", "amount_inr": 4613}}
+{"id": "test-0080", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "OD948961160098", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0081", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Bhopal", "amount_inr": null}}
+{"id": "test-0082", "output": {"intent": "cancel_order", "sentiment": "neutral", "order_id": "OD884985616494", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0083", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "381779668", "product_name": "Casio calculator", "city": null, "amount_inr": 42767}}
+{"id": "test-0084", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "AB-975047", "product_name": null, "city": null, "amount_inr": 1293}}
+{"id": "test-0085", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "929934317", "product_name": null, "city": "Ludhiana", "amount_inr": 4299}}
+{"id": "test-0086", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "49516412", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0087", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "null", "product_name": "null", "city": "null", "amount_inr": null}}
+{"id": "test-0088", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "OD913953975474", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0089", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "ORD2243462", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0090", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "OD816657856787", "product_name": null, "city": "Jaipur", "amount_inr": 4946.5}}
+{"id": "test-0091", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "OD247818716930", "product_name": "HP 15s laptop", "city": null, "amount_inr": null}}
+{"id": "test-0092", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "ORD3244217", "product_name": "boAt Rockerz 255 earphones", "city": null, "amount_inr": 22063}}
+{"id": "test-0093", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "ORD-2026-43324", "product_name": "saree", "city": null, "amount_inr": null}}
+{"id": "test-0094", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": "Levi's slim fit jeans", "city": null, "amount_inr": null}}
+{"id": "test-0095", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "ORD9897884", "product_name": null, "city": null, "amount_inr": 3608}}
+{"id": "test-0096", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "OD718157172990", "product_name": "Levi's slim fit jeans", "city": null, "amount_inr": null}}
+{"id": "test-0097", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "ORD6257060", "product_name": "Lenovo keyboard", "city": null, "amount_inr": 90}}
+{"id": "test-0098", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": "Pigeon induction cooktop", "city": null, "amount_inr": 6558.5}}
+{"id": "test-0099", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "496", "product_name": "item", "city": null, "amount_inr": 496}}
+{"id": "test-0100", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "OD819527355512", "product_name": "Pigeon induction cooktop", "city": null, "amount_inr": null}}
+{"id": "test-0101", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "ORD-2026-46591", "product_name": "Fastrack sunglasses", "city": null, "amount_inr": null}}
+{"id": "test-0102", "output": {"intent": "cancel_order", "sentiment": "neutral", "order_id": "998559972", "product_name": "Fortune sunflower oil 5L", "city": null, "amount_inr": null}}
+{"id": "test-0103", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-2026-45285", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0104", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD9700707", "product_name": null, "city": "Hyderabad", "amount_inr": 50641}}
+{"id": "test-0105", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD7732700", "product_name": "Sony WH-1000XM4 headphones", "city": null, "amount_inr": 2609}}
+{"id": "test-0106", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0107", "output": {"intent": "other", "sentiment": "positive", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0108", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Mysuru", "amount_inr": 3405}}
+{"id": "test-0109", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "333484719", "product_name": "Prestige pressure cooker 5L", "city": "Visakhapatnam", "amount_inr": null}}
+{"id": "test-0110", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "21663592", "product_name": null, "city": "Kolkata", "amount_inr": 4966}}
+{"id": "test-0111", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "32828844", "product_name": "Mi 10000mAh power bank", "city": "Raipur", "amount_inr": null}}
+{"id": "test-0112", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "null", "product_name": "boAt Rockerz 255 earphones", "city": "Nagpur", "amount_inr": null}}
+{"id": "test-0113", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD368668", "product_name": "LED bulbs pack of 4", "city": "Varanasi", "amount_inr": null}}
+{"id": "test-0114", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "AB-815244", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0115", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "#62155278", "product_name": "cricket bat", "city": "Bengaluru", "amount_inr": 626}}
+{"id": "test-0116", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "72584667", "product_name": "Levi's slim fit jeans", "city": "Bhubaneswar", "amount_inr": null}}
+{"id": "test-0117", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "null", "product_name": "Puma backpack", "city": "null", "amount_inr": 770}}
+{"id": "test-0118", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "52788798", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0119", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "18589653", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0120", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "61444043", "product_name": "Lenovo keyboard", "city": "Dehradun", "amount_inr": null}}
+{"id": "test-0121", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "ORD5836336", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0122", "output": {"intent": "cancel_order", "sentiment": "neutral", "order_id": "ORD-2026-43878", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0123", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "AB-646145", "product_name": "Levi's slim fit jeans", "city": null, "amount_inr": null}}
+{"id": "test-0124", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Kolkata", "amount_inr": 4659}}
+{"id": "test-0125", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "OD736153273236", "product_name": "OD736153273236", "city": null, "amount_inr": null}}
+{"id": "test-0126", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "97624509", "product_name": "school bag", "city": "Chandigarh", "amount_inr": null}}
+{"id": "test-0127", "output": {"intent": "other", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0128", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Amritsar", "amount_inr": 477}}
+{"id": "test-0129", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "ORD-2026-39384", "product_name": "null", "city": "Kochi", "amount_inr": 936}}
+{"id": "test-0130", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "ORD5578179", "product_name": "mehendi cones", "city": null, "amount_inr": null}}
+{"id": "test-0131", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "ORD-2026-58097", "product_name": null, "city": null, "amount_inr": 5131.99}}
+{"id": "test-0132", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "AB-844117", "product_name": null, "city": "Nagpur", "amount_inr": null}}
+{"id": "test-0133", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "390765478", "product_name": null, "city": "Mumbai", "amount_inr": 2697}}
+{"id": "test-0134", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-2026-65497", "product_name": null, "city": null, "amount_inr": 6935.25}}
+{"id": "test-0135", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "AB-970228", "product_name": "Mamaearth face wash", "city": "Nashik", "amount_inr": null}}
+{"id": "test-0136", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "46946551", "product_name": "kurta set", "city": null, "amount_inr": null}}
+{"id": "test-0137", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "AB-796808", "product_name": "Wakefit mattress", "city": null, "amount_inr": 1585}}
+{"id": "test-0138", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "ORD-2026-54915", "product_name": "Lakme foundation", "city": null, "amount_inr": 227}}
+{"id": "test-0139", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "635589085", "product_name": "Godrej almirah", "city": null, "amount_inr": null}}
+{"id": "test-0140", "output": {"intent": "other", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0141", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "104624574", "product_name": "kurta set", "city": "Agra", "amount_inr": null}}
+{"id": "test-0142", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "241500532", "product_name": "iPhone 14 case", "city": null, "amount_inr": null}}
+{"id": "test-0143", "output": {"intent": "refund_status", "sentiment": "neutral", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0144", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "ORD-2026-98630", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0145", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "ORD4774277", "product_name": "Fastrack sunglasses", "city": null, "amount_inr": null}}
+{"id": "test-0146", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "82917866", "product_name": "Lakme foundation", "city": null, "amount_inr": null}}
+{"id": "test-0147", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "65926990", "product_name": null, "city": "Bengaluru", "amount_inr": 427}}
+{"id": "test-0148", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0149", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0150", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "20360370", "product_name": null, "city": null, "amount_inr": 147}}
+{"id": "test-0151", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": 9326.5}}
+{"id": "test-0152", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "OD858486145735", "product_name": "Mi 10000mAh power bank", "city": "Agra", "amount_inr": null}}
+{"id": "test-0153", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "691513041", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0154", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "OD241855760745", "product_name": null, "city": null, "amount_inr": 1078}}
+{"id": "test-0155", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "AB-737842", "product_name": null, "city": "Hyderabad", "amount_inr": 10357}}
+{"id": "test-0156", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "ORD9745329", "product_name": "Fortune sunflower oil 5L", "city": null, "amount_inr": null}}
+{"id": "test-0157", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": 62}}
+{"id": "test-0158", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD9806258", "product_name": null, "city": null, "amount_inr": 8520}}
+{"id": "test-0159", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD2725967", "product_name": null, "city": null, "amount_inr": 728}}
+{"id": "test-0160", "output": {"intent": "cancel_order", "sentiment": "neutral", "order_id": "ORD954204", "product_name": "paneer 500g", "city": "Noida", "amount_inr": null}}
+{"id": "test-0161", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": null, "product_name": "school bag", "city": null, "amount_inr": 125}}
+{"id": "test-0162", "output": {"intent": "refund_status", "sentiment": "neutral", "order_id": "OD618196833345", "product_name": "Pigeon induction cooktop", "city": "Chandigarh", "amount_inr": 783}}
+{"id": "test-0163", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Nashik", "amount_inr": 17546}}
+{"id": "test-0164", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Kochi", "amount_inr": null}}
+{"id": "test-0165", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": "saree", "city": "Hyderabad", "amount_inr": 234}}
+{"id": "test-0166", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "OD555350893876", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0167", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-2026-81147", "product_name": null, "city": null, "amount_inr": 3911}}
+{"id": "test-0168", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": null, "product_name": "Maggi noodles 12 pack", "city": null, "amount_inr": null}}
+{"id": "test-0169", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "AB-612231", "product_name": "boAt Rockerz 255 earphones", "city": "Vadodara", "amount_inr": null}}
+{"id": "test-0170", "output": {"intent": "other", "sentiment": "positive", "order_id": "58855942", "product_name": "Levi's slim fit jeans", "city": null, "amount_inr": null}}
+{"id": "test-0171", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": "Lenovo keyboard", "city": "Guwahati", "amount_inr": 91}}
+{"id": "test-0172", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD5646680", "product_name": "Lenovo keyboard", "city": "Gurgaon", "amount_inr": null}}
+{"id": "test-0173", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Dehradun", "amount_inr": 1479}}
+{"id": "test-0174", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": null, "product_name": "Levi's slim fit jeans", "city": null, "amount_inr": null}}
+{"id": "test-0175", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "OD345473343840", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0176", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Jaipur", "amount_inr": null}}
+{"id": "test-0177", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "264079602", "product_name": "Fortune sunflower oil 5L", "city": null, "amount_inr": null}}
+{"id": "test-0178", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": null, "product_name": "cricket bat", "city": null, "amount_inr": null}}
+{"id": "test-0179", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "792427154", "product_name": "OnePlus Nord CE 3", "city": null, "amount_inr": null}}
+{"id": "test-0180", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "ORD-2026-74523", "product_name": "boAt Rockerz 255 earphones", "city": null, "amount_inr": null}}
+{"id": "test-0181", "output": {"intent": "refund_status", "sentiment": "neutral", "order_id": null, "product_name": "Havells ceiling fan", "city": null, "amount_inr": null}}
+{"id": "test-0182", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0183", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "OD999387282133", "product_name": "saree", "city": "Patna", "amount_inr": 775}}
+{"id": "test-0184", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0185", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0186", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "OD999026978248", "product_name": "kurta set", "city": null, "amount_inr": 1435}}
+{"id": "test-0187", "output": {"intent": "other", "sentiment": "neutral", "order_id": "AB-523136", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0188", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "AB-211629", "product_name": null, "city": null, "amount_inr": 3005}}
+{"id": "test-0189", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "24459779", "product_name": null, "city": null, "amount_inr": 1262}}
+{"id": "test-0190", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "ORD5947329", "product_name": "Samsung 43 inch smart TV", "city": null, "amount_inr": 27900}}
+{"id": "test-0191", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "138034715", "product_name": null, "city": null, "amount_inr": 250}}
+{"id": "test-0192", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": null, "product_name": "new phone charger", "city": null, "amount_inr": null}}
+{"id": "test-0193", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": 680}}
+{"id": "test-0194", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "ORD-2026-20493", "product_name": null, "city": "Bengaluru", "amount_inr": null}}
+{"id": "test-0195", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "#96305268", "product_name": "Cetaphil moisturiser", "city": null, "amount_inr": 3637.25}}
+{"id": "test-0196", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "46038775", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0197", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "16134609", "product_name": "Lakme foundation", "city": null, "amount_inr": null}}
+{"id": "test-0198", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "9701453", "product_name": null, "city": "Mysuru", "amount_inr": null}}
+{"id": "test-0199", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Vadodara", "amount_inr": 36286}}
+{"id": "test-0200", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "36756821", "product_name": "ginger tea", "city": "Indore", "amount_inr": 2024}}
+{"id": "test-0201", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": "ORD-2026-57778", "product_name": "Maggi noodles 12 pack", "city": "Varanasi", "amount_inr": null}}
+{"id": "test-0202", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "AB-381906", "product_name": "Levi's slim fit jeans", "city": "Mumbai", "amount_inr": null}}
+{"id": "test-0203", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "OD722426104818", "product_name": null, "city": "Mumbai", "amount_inr": null}}
+{"id": "test-0204", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "39450839", "product_name": null, "city": null, "amount_inr": null}}
+{"id": "test-0205", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "OD451683502488", "product_name": "unknown", "city": "unknown", "amount_inr": 2345}}
+{"id": "test-0206", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "AB-80571", "product_name": null, "city": "Indore", "amount_inr": 4087}}
+{"id": "test-0207", "output": {"intent": "damaged_item", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Amritsar", "amount_inr": 245}}
+{"id": "test-0208", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": null, "product_name": "iPhone 14 case", "city": "Gurgaon", "amount_inr": 5916.99}}
+{"id": "test-0209", "output": {"intent": "other", "sentiment": "negative", "order_id": "ORD-2026-92920", "product_name": null, "city": "Ranchi", "amount_inr": 8095.99}}
+{"id": "test-0210", "output": {"intent": "other", "sentiment": "negative", "order_id": null, "product_name": "mehendi cones", "city": "Nagpur", "amount_inr": 705}}
+{"id": "test-0211", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "OD654958561874", "product_name": "cricket bat", "city": null, "amount_inr": null}}
+{"id": "test-0212", "output": {"intent": "refund_status", "sentiment": "neutral", "order_id": "80404407", "product_name": null, "city": null, "amount_inr": 6610.25}}
+{"id": "test-0213", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "AB-992021", "product_name": null, "city": null, "amount_inr": 17762}}
+{"id": "test-0214", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "447284242", "product_name": null, "city": "Guwahati", "amount_inr": 1800.5}}
+{"id": "test-0215", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "ORD-2026-69999", "product_name": "Havells ceiling fan", "city": null, "amount_inr": null}}
+{"id": "test-0216", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "AB-46619", "product_name": "Tata Tea Gold 1kg", "city": null, "amount_inr": 4595.99}}
+{"id": "test-0217", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "OD379197188578", "product_name": "Casio calculator", "city": null, "amount_inr": null}}
+{"id": "test-0218", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "627870956", "product_name": null, "city": null, "amount_inr": 792}}
+{"id": "test-0219", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": null, "product_name": null, "city": "Noida", "amount_inr": 842}}
+{"id": "test-0220", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": null, "product_name": null, "city": null, "amount_inr": null}}

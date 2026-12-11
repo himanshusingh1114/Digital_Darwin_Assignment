@@ -1,0 +1,14 @@
+{
+  "n": 220,
+  "valid_json_pct": 100.0,
+  "field_f1": 0.9283,
+  "exact_match": 0.7136,
+  "per_field_f1": {
+    "intent": 0.9591,
+    "sentiment": 0.7545,
+    "order_id": 0.9969,
+    "product_name": 0.9957,
+    "city": 1.0,
+    "amount_inr": 1.0
+  }
+}

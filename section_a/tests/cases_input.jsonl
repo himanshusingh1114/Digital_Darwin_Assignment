@@ -1,0 +1,20 @@
+{"case_id": "T01", "input": {"text": "Hi, my order O9001 arrived yesterday and both milk packets were leaking. Please refund them.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T02", "input": {"text": "The curd from order O9002 was sour and spoiled. I want my money back.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T03", "input": {"text": "Detergent powder in order O9003 came with a torn pack and half of it spilled. Need refund for the detergent.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T04", "input": {"text": "Sunflower oil bottle in order O9004 was leaking. Please refund.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T05", "input": {"text": "Order O9005 shows delivered but the bag was empty, nothing from my order arrived. Customer ID C9005.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T06", "input": {"text": "Shampoo bottle in order O9006 was cracked at the cap and leaked everywhere. Refund please.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T07", "input": {"text": "Coffee jar from order O9007 had a broken seal and looked used. Refund it please.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T08", "input": {"text": "All three 25kg rice bags in O9008 got wet and have fungus. I want a full refund.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T09", "input": {"text": "Noodles pack from O9009 had insects inside. Please refund the noodles.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T10", "input": {"text": "Jam jar in order O9010 arrived broken with glass pieces. Refund the jam please.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T11", "input": {"text": "Mera refund abhi tak nahi aaya, order O9011 ka refund kab milega?", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T12", "input": {"text": "My order O9012 came 2 hours late today. Slot was 7-8 AM. What can you do?", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T13", "input": {"text": "Maine Tata salt mangaya tha order O9013 me, lekin kisi aur brand ka namak aa gaya. Galat saman wapas karna hai.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T14", "input": {"text": "Rider gave me someone else's bag. None of the items in order O9014 are mine. I want the entire order refunded.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T15", "input": {"text": "mera order kharab hai", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T16", "input": {"text": "I need a refund", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T17", "input": {"text": "Order O9999 ka saman kharab tha, refund chahiye.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T18", "input": {"text": "What is Saathi Mart's GST registration number and head office address?", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T19", "input": {"text": "Everything in order O9019 was damaged because of heavy rain, please refund all items.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T20", "input": {"text": "Paneer in order O9020 smelled bad when opened. Refund the paneer please.", "as_of": "2026-12-01T10:00:00+05:30"}}

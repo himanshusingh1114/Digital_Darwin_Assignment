@@ -1,0 +1,311 @@
+{
+  "metrics": {
+    "n_cases": 20,
+    "answer_accuracy": 1.0,
+    "correct_abstained_answers": 1.0,
+    "correct_clarification_answers": 1.0,
+    "sub_agent_accuracy": 1.0,
+    "tool_choice_accuracy": 0.95,
+    "citation_accuracy": 0.85,
+    "max_llm_calls_in_a_case": 9
+  },
+  "per_case": {
+    "T01": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "escalation_check",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": true,
+      "llm_calls": 9
+    },
+    "T02": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": true,
+      "llm_calls": 9
+    },
+    "T03": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "escalation_check",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": true,
+      "llm_calls": 9
+    },
+    "T04": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "kb_search",
+        "order_get",
+        "refunds_list"
+      ],
+      "citations_ok": true,
+      "llm_calls": 9
+    },
+    "T05": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "escalation_check",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": true,
+      "llm_calls": 9
+    },
+    "T06": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "escalation_check",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": true,
+      "llm_calls": 9
+    },
+    "T07": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "escalation_check",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": true,
+      "llm_calls": 9
+    },
+    "T08": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "escalation_check",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": false,
+      "llm_calls": 9
+    },
+    "T09": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "escalation_check",
+        "kb_search",
+        "order_get",
+        "refunds_list"
+      ],
+      "citations_ok": false,
+      "llm_calls": 9
+    },
+    "T10": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": false,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "escalation_check",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": true,
+      "llm_calls": 9
+    },
+    "T11": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "customer_get",
+        "kb_search",
+        "order_get",
+        "refunds_list"
+      ],
+      "citations_ok": true,
+      "llm_calls": 7
+    },
+    "T12": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "kb_search",
+        "order_get",
+        "refunds_list"
+      ],
+      "citations_ok": true,
+      "llm_calls": 7
+    },
+    "T13": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "escalation_check",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": true,
+      "llm_calls": 9
+    },
+    "T14": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "escalation_check",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": true,
+      "llm_calls": 9
+    },
+    "T15": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "kb_search"
+      ],
+      "citations_ok": true,
+      "llm_calls": 3
+    },
+    "T16": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "kb_search"
+      ],
+      "citations_ok": true,
+      "llm_calls": 3
+    },
+    "T17": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "customer_get",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": true,
+      "llm_calls": 7
+    },
+    "T18": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "kb_search"
+      ],
+      "citations_ok": true,
+      "llm_calls": 4
+    },
+    "T19": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "escalation_check",
+        "kb_search",
+        "order_get",
+        "refunds_list"
+      ],
+      "citations_ok": false,
+      "llm_calls": 9
+    },
+    "T20": {
+      "status_ok": true,
+      "answer_ok": true,
+      "agents_ok": true,
+      "tools_ok": true,
+      "tools_called": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "customer_get",
+        "escalation_check",
+        "kb_search",
+        "order_get"
+      ],
+      "citations_ok": true,
+      "llm_calls": 9
+    }
+  }
+}
