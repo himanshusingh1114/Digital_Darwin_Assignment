@@ -52,7 +52,16 @@ pip install -r requirements.txt     # for a GPU, install the CUDA build of torch
 **Hinglish share: 34 %, not 42 %.** The specs asked for 42 % Hinglish, but Hinglish messages failed the language check more often, so the accepted data is 34.2 % Hinglish in every split (train 34.2 %, validation 34.1 %, test 34.1 %). That is a little below the "about 40 %" in the task.
 **Generators used:** gpt-oss-120b wrote 958 of the accepted messages, gpt-oss-20b 668 and qwen3.8-27b 518. Mixing three models varies the writing style.
 
-**Manual check (≥ 100 rows):** see `data/manual_check.md`. **← must be done by me (Himanshu) before submitting**: read the rows, mark each label correct or wrong, and note what was fixed.
+**Manual check (100 rows, `train-0001` … `train-0100`):** full details in [`data/manual_check.md`](data/manual_check.md). Every row was read and compared with all 6 labels; the check was done with Claude Code (automated checks plus a row-by-row reading).
+* **Extraction labels (order_id, product_name, city, amount_inr):** 400 / 400 correct.
+* **Intent:** 97 / 100 correct. 3 messages describe a different problem than their label (0005 and 0010 are really late deliveries), and 1 message has several intents.
+* **Sentiment:** 1 clear error (0068: a polite request labelled negative). 9 more rows sit on the neutral/negative border, where either label is defensible.
+* **All 6 labels clearly correct:** 96 / 100 rows.
+* **What follows from this:**
+  * the extraction labels are reliable;
+  * intent and sentiment carry about 4 % noise, which fits the fine-tuned model's lower sentiment F1;
+  * amounts are random relative to the product (e.g. a ₹919 TV), a realism limitation that does not affect the labels.
+* **The data files were left unchanged,** so they match the published model exactly. The 4 clear errors are listed for the next data round.
 
 ## How the models were tested
 Both models use **the same prompt** (`common.SYSTEM` with the chat template; Qwen3 "thinking" turned off), the same greedy decoding (`max_new_tokens=120`), the same 220 test rows and the same metrics:
