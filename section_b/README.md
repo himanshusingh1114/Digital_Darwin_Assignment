@@ -1,6 +1,6 @@
 # Section B – Fine-tuning a small LM for Hinglish order-complaint extraction
 
-**Author:** Himanshu (23AI025)
+**Author:** Himanshu (23AI026)
 **Base model:** `Qwen/Qwen3-1.7B`, LoRA r = 16, alpha = 32 on q, k, v, o, gate, up, down; fp16 on a free Colab T4.
 **Hugging Face:**
 * LoRA adapter: https://huggingface.co/hshhimanshu1114/hinglish-order-extraction-qwen3-1.7b-lora

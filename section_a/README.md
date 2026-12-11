@@ -1,6 +1,6 @@
 # Section A – Saathi Mart multi-agent support system with MCP
 
-**Author:** Himanshu (23AI025)
+**Author:** Himanshu (23AI026)
 
 The system reads a customer message (English or Hinglish), plans, and delegates to three sub-agents:
 * `triage_agent` finds the category and help articles;
